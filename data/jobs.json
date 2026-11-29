@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-11-28T19:24:44.564857+00:00",
-  "count": 83,
+  "generated_at": "2026-11-29T01:46:41.432351+00:00",
+  "count": 85,
   "jobs": [
+    {
+      "id": "742865a0e55fb0ba",
+      "title": "Lead Product Manager, Financial Institutions",
+      "company": "TRM Labs",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-lead-product-manager-financial-institutions-trm-labs-1138235",
+      "source": "RemoteOK",
+      "salary": null,
+      "posted": "2026-11-28",
+      "tags": [
+        "product"
+      ],
+      "first_seen": "2026-11-29T01:46:41.432351+00:00"
+    },
+    {
+      "id": "eab0140a8a9df575",
+      "title": "Senior Product Manager, Offers & Loyalty Partnerships",
+      "company": "Hopper",
+      "location": "Canada Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-offers-loyalty-partnerships-hopper-1138234",
+      "source": "RemoteOK",
+      "salary": "$299,000\u2013$380,000",
+      "posted": "2026-11-28",
+      "tags": [
+        "product"
+      ],
+      "first_seen": "2026-11-29T01:46:41.432351+00:00"
+    },
     {
       "id": "5988ae8dc08b187f",
       "title": "Kirana Club : Product Manager II - Commerce",
@@ -232,11 +260,11 @@
       "first_seen": "2026-11-21T10:30:17.157744+00:00"
     },
     {
-      "id": "18cf3edc6718f965",
+      "id": "ef976cc5081d84d2",
       "title": "Staff Product Manager, Agentic Ads Buying",
       "company": "Reddit",
       "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
       "source": "Greenhouse",
       "salary": null,
       "posted": "2026-11-28",
@@ -244,11 +272,11 @@
       "first_seen": "2026-11-21T01:53:59.632899+00:00"
     },
     {
-      "id": "ef976cc5081d84d2",
+      "id": "18cf3edc6718f965",
       "title": "Staff Product Manager, Agentic Ads Buying",
       "company": "Reddit",
       "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
       "source": "Greenhouse",
       "salary": null,
       "posted": "2026-11-28",
