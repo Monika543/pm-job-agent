@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-11-30T12:44:31.463431+00:00",
-  "count": 87,
+  "generated_at": "2026-12-01T05:20:36.623516+00:00",
+  "count": 89,
   "jobs": [
+    {
+      "id": "c17b427a0092d093",
+      "title": "Staff Product Manager, Social Support",
+      "company": "Coinbase",
+      "location": "Remote - USA",
+      "url": "https://www.coinbase.com/careers/positions/8031207?gh_jid=8031207",
+      "source": "Greenhouse",
+      "salary": null,
+      "posted": "2026-11-30",
+      "tags": [],
+      "first_seen": "2026-12-01T05:20:36.623516+00:00"
+    },
+    {
+      "id": "8b8178565c61ecfd",
+      "title": "Staff Product Manager, Infrastructure",
+      "company": "Stripe",
+      "location": "US-Seattle, US-Remote",
+      "url": "https://stripe.com/jobs/search?gh_jid=8165265",
+      "source": "Greenhouse",
+      "salary": null,
+      "posted": "2026-11-30",
+      "tags": [],
+      "first_seen": "2026-12-01T05:20:36.623516+00:00"
+    },
     {
       "id": "6506c89a252312fa",
       "title": "Product Manager II - Commerce (Kirana Club)",
@@ -192,11 +216,11 @@
       "first_seen": "2026-11-23T23:09:51.156207+00:00"
     },
     {
-      "id": "710bd9c484f5cd3d",
-      "title": "Product Manager, Infrastructure",
-      "company": "Stripe",
-      "location": "US-Seattle, US-Remote",
-      "url": "https://stripe.com/jobs/search?gh_jid=8165265",
+      "id": "3bee066de6ed4dfc",
+      "title": "Senior IT Product Manager, Salesforce CRM",
+      "company": "GitLab",
+      "location": "Remote, United States",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8855883002",
       "source": "Greenhouse",
       "salary": null,
       "posted": "2026-11-23",
@@ -204,11 +228,11 @@
       "first_seen": "2026-11-23T23:09:51.156207+00:00"
     },
     {
-      "id": "3bee066de6ed4dfc",
-      "title": "Senior IT Product Manager, Salesforce CRM",
-      "company": "GitLab",
-      "location": "Remote, United States",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8855883002",
+      "id": "710bd9c484f5cd3d",
+      "title": "Product Manager, Infrastructure",
+      "company": "Stripe",
+      "location": "US-Seattle, US-Remote",
+      "url": "https://stripe.com/jobs/search?gh_jid=8165265",
       "source": "Greenhouse",
       "salary": null,
       "posted": "2026-11-23",
@@ -286,11 +310,11 @@
       "first_seen": "2026-11-21T10:30:17.157744+00:00"
     },
     {
-      "id": "18cf3edc6718f965",
+      "id": "ef976cc5081d84d2",
       "title": "Staff Product Manager, Agentic Ads Buying",
       "company": "Reddit",
       "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
       "source": "Greenhouse",
       "salary": null,
       "posted": "2026-11-28",
@@ -298,11 +322,11 @@
       "first_seen": "2026-11-21T01:53:59.632899+00:00"
     },
     {
-      "id": "ef976cc5081d84d2",
+      "id": "18cf3edc6718f965",
       "title": "Staff Product Manager, Agentic Ads Buying",
       "company": "Reddit",
       "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
       "source": "Greenhouse",
       "salary": null,
       "posted": "2026-11-28",
