@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-02T00:49:31.365938+00:00",
-  "count": 90,
+  "generated_at": "2026-12-03T01:23:43.906110+00:00",
+  "count": 89,
   "jobs": [
+    {
+      "id": "f0206182587accd2",
+      "title": "Product Manager II, Advanced Trading",
+      "company": "Coinbase",
+      "location": "Remote - USA",
+      "url": "https://www.coinbase.com/careers/positions/8258909?gh_jid=8258909",
+      "source": "Greenhouse",
+      "salary": null,
+      "posted": "2026-12-02",
+      "tags": [],
+      "first_seen": "2026-12-03T01:23:43.906110+00:00"
+    },
     {
       "id": "1fdaa44b2d14105d",
       "title": "Staff Product Manager, Experimental Projects",
@@ -148,7 +160,7 @@
       "url": "https://www.coinbase.com/careers/positions/8396806?gh_jid=8396806",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-11-25",
+      "posted": "2026-12-02",
       "tags": [],
       "first_seen": "2026-11-25T16:35:16.011745+00:00"
     },
@@ -322,18 +334,6 @@
       "first_seen": "2026-11-21T10:30:17.157744+00:00"
     },
     {
-      "id": "18cf3edc6718f965",
-      "title": "Staff Product Manager, Agentic Ads Buying",
-      "company": "Reddit",
-      "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
-      "source": "Greenhouse",
-      "salary": null,
-      "posted": "2026-12-01",
-      "tags": [],
-      "first_seen": "2026-11-21T01:53:59.632899+00:00"
-    },
-    {
       "id": "ef976cc5081d84d2",
       "title": "Staff Product Manager, Agentic Ads Buying",
       "company": "Reddit",
@@ -341,7 +341,19 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-01",
+      "posted": "2026-12-02",
+      "tags": [],
+      "first_seen": "2026-11-21T01:53:59.632899+00:00"
+    },
+    {
+      "id": "18cf3edc6718f965",
+      "title": "Staff Product Manager, Agentic Ads Buying",
+      "company": "Reddit",
+      "location": "Remote - United States",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
+      "source": "Greenhouse",
+      "salary": null,
+      "posted": "2026-12-02",
       "tags": [],
       "first_seen": "2026-11-21T01:53:59.632899+00:00"
     },
@@ -545,7 +557,7 @@
       "url": "https://www.coinbase.com/careers/positions/8356842?gh_jid=8356842",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-11-16",
+      "posted": "2026-12-02",
       "tags": [],
       "first_seen": "2026-11-10T05:29:23.023974+00:00"
     },
@@ -621,7 +633,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8359289",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-01",
+      "posted": "2026-12-02",
       "tags": [],
       "first_seen": "2026-11-07T00:31:51.824787+00:00"
     },
@@ -672,7 +684,7 @@
       "url": "https://www.coinbase.com/careers/positions/8356838?gh_jid=8356838",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-11-08",
+      "posted": "2026-12-02",
       "tags": [],
       "first_seen": "2026-11-06T01:18:11.797042+00:00"
     },
@@ -761,18 +773,6 @@
       "first_seen": "2026-11-03T20:43:01.385985+00:00"
     },
     {
-      "id": "01cd65e2b4a4becf",
-      "title": "Senior Product Manager - Data Integrations",
-      "company": "GitLab",
-      "location": "Bangalore, India",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8905040002",
-      "source": "Greenhouse",
-      "salary": null,
-      "posted": "2026-11-06",
-      "tags": [],
-      "first_seen": "2026-11-02T21:12:47.810952+00:00"
-    },
-    {
       "id": "ac204a69485e4709",
       "title": "Product Manager II - Ads",
       "company": "Razorpay",
@@ -792,7 +792,7 @@
       "url": "https://www.coinbase.com/careers/positions/8318557?gh_jid=8318557",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-11-09",
+      "posted": "2026-12-02",
       "tags": [],
       "first_seen": "2026-10-28T17:44:00.233577+00:00"
     },
@@ -881,18 +881,6 @@
       "first_seen": "2026-10-21T19:02:59.522501+00:00"
     },
     {
-      "id": "50c238ba2b3692b3",
-      "title": "Product Manager II, Advanced Trade",
-      "company": "Coinbase",
-      "location": "Remote - USA",
-      "url": "https://www.coinbase.com/careers/positions/8258909?gh_jid=8258909",
-      "source": "Greenhouse",
-      "salary": null,
-      "posted": "2026-10-30",
-      "tags": [],
-      "first_seen": "2026-10-14T14:13:58.632415+00:00"
-    },
-    {
       "id": "eee3cdb6f5f028cc",
       "title": "Lead Product Manager(SaaS + AI)",
       "company": "Zenoti",
@@ -948,7 +936,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8237639",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-11-23",
+      "posted": "2026-12-02",
       "tags": [],
       "first_seen": "2026-10-01T20:01:08.754188+00:00"
     },
@@ -1044,7 +1032,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8075185",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-01",
+      "posted": "2026-12-02",
       "tags": [],
       "first_seen": "2026-08-06T23:52:08.792183+00:00"
     },
