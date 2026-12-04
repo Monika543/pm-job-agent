@@ -1,7 +1,67 @@
 {
-  "generated_at": "2026-12-04T14:09:26.212875+00:00",
-  "count": 83,
+  "generated_at": "2026-12-04T22:15:44.214343+00:00",
+  "count": 87,
   "jobs": [
+    {
+      "id": "632c06f9cebd9d42",
+      "title": "Product Manager II, FP&A",
+      "company": "Coinbase",
+      "location": "Remote - USA",
+      "url": "https://www.coinbase.com/careers/positions/8318557?gh_jid=8318557",
+      "source": "Greenhouse",
+      "salary": null,
+      "posted": "2026-12-04",
+      "tags": [],
+      "first_seen": "2026-12-04T22:15:44.214343+00:00"
+    },
+    {
+      "id": "a9f66351a5f6be66",
+      "title": "Product Lead, Authorization Boost",
+      "company": "Stripe",
+      "location": "New York, Seattle, San Francisco, US - Remote",
+      "url": "https://stripe.com/jobs/search?gh_jid=8447249",
+      "source": "Greenhouse",
+      "salary": null,
+      "posted": "2026-12-04",
+      "tags": [],
+      "first_seen": "2026-12-04T22:15:44.214343+00:00"
+    },
+    {
+      "id": "10dc7077fb42e4e6",
+      "title": "Group Product Manager",
+      "company": "Meesho",
+      "location": "Bangalore, Karnataka",
+      "url": "https://jobs.lever.co/meesho/d7924eb1-301e-4098-ab7b-f3a4c92c210a",
+      "source": "Lever",
+      "salary": null,
+      "posted": "2026-06-29",
+      "tags": [],
+      "first_seen": "2026-12-04T22:15:44.214343+00:00"
+    },
+    {
+      "id": "5134e28b3a181424",
+      "title": "Product Manager II",
+      "company": "Meesho",
+      "location": "Bangalore, Karnataka",
+      "url": "https://jobs.lever.co/meesho/5dca8c71-9993-438f-ad51-da3c7f4be692",
+      "source": "Lever",
+      "salary": null,
+      "posted": "2026-08-18",
+      "tags": [],
+      "first_seen": "2026-12-04T22:15:44.214343+00:00"
+    },
+    {
+      "id": "caac7efe1e5aaad7",
+      "title": "Senior Product Manager - Data & Analytics Platform",
+      "company": "Meesho",
+      "location": "Bangalore, Karnataka",
+      "url": "https://jobs.lever.co/meesho/97ce9e5a-a8bb-446d-a8db-9078603b106f",
+      "source": "Lever",
+      "salary": null,
+      "posted": "2026-09-23",
+      "tags": [],
+      "first_seen": "2026-12-04T22:15:44.214343+00:00"
+    },
     {
       "id": "f0206182587accd2",
       "title": "Product Manager II, Advanced Trading",
@@ -334,11 +394,11 @@
       "first_seen": "2026-11-21T10:30:17.157744+00:00"
     },
     {
-      "id": "ef976cc5081d84d2",
+      "id": "18cf3edc6718f965",
       "title": "Staff Product Manager, Agentic Ads Buying",
       "company": "Reddit",
       "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
       "source": "Greenhouse",
       "salary": null,
       "posted": "2026-12-03",
@@ -346,11 +406,11 @@
       "first_seen": "2026-11-21T01:53:59.632899+00:00"
     },
     {
-      "id": "18cf3edc6718f965",
+      "id": "ef976cc5081d84d2",
       "title": "Staff Product Manager, Agentic Ads Buying",
       "company": "Reddit",
       "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
       "source": "Greenhouse",
       "salary": null,
       "posted": "2026-12-03",
@@ -749,18 +809,6 @@
       "first_seen": "2026-11-03T20:43:01.385985+00:00"
     },
     {
-      "id": "4747f34ce4ed56f5",
-      "title": "Senior Enterprise Product Manager, FP&A",
-      "company": "Coinbase",
-      "location": "Remote - USA",
-      "url": "https://www.coinbase.com/careers/positions/8318557?gh_jid=8318557",
-      "source": "Greenhouse",
-      "salary": null,
-      "posted": "2026-12-02",
-      "tags": [],
-      "first_seen": "2026-10-28T17:44:00.233577+00:00"
-    },
-    {
       "id": "1720fea23ba62d4b",
       "title": "Product Manager II, Wallets and DeFi",
       "company": "Coinbase",
@@ -936,7 +984,7 @@
       "url": "https://www.coinbase.com/careers/positions/8204571?gh_jid=8204571",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-11-28",
+      "posted": "2026-12-04",
       "tags": [],
       "first_seen": "2026-09-15T18:38:36.864289+00:00"
     },
