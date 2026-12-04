@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T03:46:34.242463+00:00",
-  "count": 87,
+  "generated_at": "2026-12-04T14:09:26.212875+00:00",
+  "count": 83,
   "jobs": [
     {
       "id": "f0206182587accd2",
@@ -334,11 +334,11 @@
       "first_seen": "2026-11-21T10:30:17.157744+00:00"
     },
     {
-      "id": "18cf3edc6718f965",
+      "id": "ef976cc5081d84d2",
       "title": "Staff Product Manager, Agentic Ads Buying",
       "company": "Reddit",
       "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
       "source": "Greenhouse",
       "salary": null,
       "posted": "2026-12-03",
@@ -346,11 +346,11 @@
       "first_seen": "2026-11-21T01:53:59.632899+00:00"
     },
     {
-      "id": "ef976cc5081d84d2",
+      "id": "18cf3edc6718f965",
       "title": "Staff Product Manager, Agentic Ads Buying",
       "company": "Reddit",
       "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
       "source": "Greenhouse",
       "salary": null,
       "posted": "2026-12-03",
@@ -720,7 +720,7 @@
       "url": "https://www.coinbase.com/careers/positions/8351170?gh_jid=8351170",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-03",
+      "posted": "2026-12-04",
       "tags": [],
       "first_seen": "2026-11-05T01:12:38.556074+00:00"
     },
@@ -735,18 +735,6 @@
       "posted": "2026-11-19",
       "tags": [],
       "first_seen": "2026-11-04T19:10:45.719304+00:00"
-    },
-    {
-      "id": "0867b28ebcf32110",
-      "title": "Staff Product Manager",
-      "company": "Razorpay",
-      "location": "Bengaluru",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4727236005",
-      "source": "Greenhouse",
-      "salary": null,
-      "posted": "2026-11-25",
-      "tags": [],
-      "first_seen": "2026-11-04T10:14:48.630214+00:00"
     },
     {
       "id": "473f04a92e6a5959",
@@ -819,18 +807,6 @@
       "posted": "2026-11-27",
       "tags": [],
       "first_seen": "2026-10-23T13:58:51.327433+00:00"
-    },
-    {
-      "id": "5134e28b3a181424",
-      "title": "Product Manager II",
-      "company": "Meesho",
-      "location": "Bangalore, Karnataka",
-      "url": "https://jobs.lever.co/meesho/5dca8c71-9993-438f-ad51-da3c7f4be692",
-      "source": "Lever",
-      "salary": null,
-      "posted": "2026-08-18",
-      "tags": [],
-      "first_seen": "2026-10-22T08:10:48.174906+00:00"
     },
     {
       "id": "1f9f405ce0fb803d",
@@ -917,18 +893,6 @@
       "first_seen": "2026-10-01T20:01:08.754188+00:00"
     },
     {
-      "id": "caac7efe1e5aaad7",
-      "title": "Senior Product Manager - Data & Analytics Platform",
-      "company": "Meesho",
-      "location": "Bangalore, Karnataka",
-      "url": "https://jobs.lever.co/meesho/97ce9e5a-a8bb-446d-a8db-9078603b106f",
-      "source": "Lever",
-      "salary": null,
-      "posted": "2026-09-23",
-      "tags": [],
-      "first_seen": "2026-09-28T09:12:16.309895+00:00"
-    },
-    {
       "id": "46b4afb01f5ff80b",
       "title": "Group Product Manager, Money Movement",
       "company": "Coinbase",
@@ -1011,18 +975,6 @@
       "posted": "2026-12-03",
       "tags": [],
       "first_seen": "2026-08-06T23:52:08.792183+00:00"
-    },
-    {
-      "id": "10dc7077fb42e4e6",
-      "title": "Group Product Manager",
-      "company": "Meesho",
-      "location": "Bangalore, Karnataka",
-      "url": "https://jobs.lever.co/meesho/d7924eb1-301e-4098-ab7b-f3a4c92c210a",
-      "source": "Lever",
-      "salary": null,
-      "posted": "2026-06-29",
-      "tags": [],
-      "first_seen": "2026-07-27T06:20:37.301841+00:00"
     },
     {
       "id": "69315883598b1f9d",
