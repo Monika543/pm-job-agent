@@ -1,7 +1,49 @@
 {
-  "generated_at": "2026-12-05T05:30:14.836831+00:00",
-  "count": 86,
+  "generated_at": "2026-12-05T14:58:39.275758+00:00",
+  "count": 89,
   "jobs": [
+    {
+      "id": "3a8dc1c772a75f25",
+      "title": "Technical Product Manager",
+      "company": "Miratech",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-technical-product-manager-miratech-1138573",
+      "source": "RemoteOK",
+      "salary": null,
+      "posted": "2026-12-04",
+      "tags": [
+        "programming"
+      ],
+      "first_seen": "2026-12-05T14:58:39.275758+00:00"
+    },
+    {
+      "id": "1b3444a55cc277d8",
+      "title": "Associate Product Manager, Media Solutions",
+      "company": "Avery Dennison",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-associate-product-manager-media-solutions-avery-dennison-1138565",
+      "source": "RemoteOK",
+      "salary": null,
+      "posted": "2026-12-04",
+      "tags": [
+        "marketing"
+      ],
+      "first_seen": "2026-12-05T14:58:39.275758+00:00"
+    },
+    {
+      "id": "1e9b34a8fbe91f45",
+      "title": "Product Manager, Media Solutions",
+      "company": "Avery Dennison",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-product-manager-media-solutions-avery-dennison-1138563",
+      "source": "RemoteOK",
+      "salary": null,
+      "posted": "2026-12-04",
+      "tags": [
+        "marketing"
+      ],
+      "first_seen": "2026-12-05T14:58:39.275758+00:00"
+    },
     {
       "id": "632c06f9cebd9d42",
       "title": "Product Manager II, FP&A",
