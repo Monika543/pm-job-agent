@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T22:15:44.214343+00:00",
-  "count": 87,
+  "generated_at": "2026-12-05T05:30:14.836831+00:00",
+  "count": 86,
   "jobs": [
     {
       "id": "632c06f9cebd9d42",
@@ -394,11 +394,11 @@
       "first_seen": "2026-11-21T10:30:17.157744+00:00"
     },
     {
-      "id": "18cf3edc6718f965",
+      "id": "ef976cc5081d84d2",
       "title": "Staff Product Manager, Agentic Ads Buying",
       "company": "Reddit",
       "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
       "source": "Greenhouse",
       "salary": null,
       "posted": "2026-12-03",
@@ -406,11 +406,11 @@
       "first_seen": "2026-11-21T01:53:59.632899+00:00"
     },
     {
-      "id": "ef976cc5081d84d2",
+      "id": "18cf3edc6718f965",
       "title": "Staff Product Manager, Agentic Ads Buying",
       "company": "Reddit",
       "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
       "source": "Greenhouse",
       "salary": null,
       "posted": "2026-12-03",
@@ -771,18 +771,6 @@
       "posted": "2026-11-05",
       "tags": [],
       "first_seen": "2026-11-06T01:18:11.797042+00:00"
-    },
-    {
-      "id": "8de371fff24f36df",
-      "title": "Senior Product Manager, Payments",
-      "company": "Coinbase",
-      "location": "Remote - USA",
-      "url": "https://www.coinbase.com/careers/positions/8351170?gh_jid=8351170",
-      "source": "Greenhouse",
-      "salary": null,
-      "posted": "2026-12-04",
-      "tags": [],
-      "first_seen": "2026-11-05T01:12:38.556074+00:00"
     },
     {
       "id": "57355b528a55358c",
