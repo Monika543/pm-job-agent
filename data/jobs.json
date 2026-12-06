@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T22:11:45.752759+00:00",
-  "count": 89,
+  "generated_at": "2026-12-06T05:08:49.974685+00:00",
+  "count": 88,
   "jobs": [
     {
       "id": "3a8dc1c772a75f25",
@@ -443,7 +443,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-03",
+      "posted": "2026-12-05",
       "tags": [],
       "first_seen": "2026-11-21T01:53:59.632899+00:00"
     },
@@ -455,7 +455,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-03",
+      "posted": "2026-12-05",
       "tags": [],
       "first_seen": "2026-11-21T01:53:59.632899+00:00"
     },
@@ -735,7 +735,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8359289",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-03",
+      "posted": "2026-12-05",
       "tags": [],
       "first_seen": "2026-11-07T00:31:51.824787+00:00"
     },
@@ -799,18 +799,6 @@
       "source": "Greenhouse",
       "salary": null,
       "posted": "2026-11-23",
-      "tags": [],
-      "first_seen": "2026-11-06T01:18:11.797042+00:00"
-    },
-    {
-      "id": "d8e2d68bd810b153",
-      "title": "Product Manager II",
-      "company": "Coinbase",
-      "location": "Remote - USA",
-      "url": "https://www.coinbase.com/careers/positions/8356842?gh_jid=8356842",
-      "source": "Greenhouse",
-      "salary": null,
-      "posted": "2026-11-05",
       "tags": [],
       "first_seen": "2026-11-06T01:18:11.797042+00:00"
     },
@@ -1050,7 +1038,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8075185",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-03",
+      "posted": "2026-12-05",
       "tags": [],
       "first_seen": "2026-08-06T23:52:08.792183+00:00"
     },
