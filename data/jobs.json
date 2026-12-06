@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-12-06T05:08:49.974685+00:00",
-  "count": 88,
+  "generated_at": "2026-12-06T14:58:07.972586+00:00",
+  "count": 90,
   "jobs": [
+    {
+      "id": "f21a98f3ded11a55",
+      "title": "Product Manager",
+      "company": "EULER",
+      "location": "Worldwide",
+      "url": "https://remoteOK.com/remote-jobs/remote-product-manager-euler-1138626",
+      "source": "RemoteOK",
+      "salary": null,
+      "posted": "2026-12-05",
+      "tags": [
+        "product"
+      ],
+      "first_seen": "2026-12-06T14:58:07.972586+00:00"
+    },
+    {
+      "id": "8810352486bded90",
+      "title": "Principal Product Manager - ClickStack",
+      "company": "ClickHouse",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-principal-product-manager-clickstack-clickhouse-1138599",
+      "source": "RemoteOK",
+      "salary": "$190,000\u2013$265,000",
+      "posted": "2026-12-05",
+      "tags": [
+        "programming"
+      ],
+      "first_seen": "2026-12-06T14:58:07.972586+00:00"
+    },
     {
       "id": "3a8dc1c772a75f25",
       "title": "Technical Product Manager",
