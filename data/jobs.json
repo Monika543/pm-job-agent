@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T22:15:54.593658+00:00",
-  "count": 90,
+  "generated_at": "2026-12-07T05:33:45.174975+00:00",
+  "count": 88,
   "jobs": [
     {
       "id": "f21a98f3ded11a55",
@@ -764,33 +764,6 @@
       "source": "Greenhouse",
       "salary": null,
       "posted": "2026-12-05",
-      "tags": [],
-      "first_seen": "2026-11-07T00:31:51.824787+00:00"
-    },
-    {
-      "id": "1c54b4583d5d16e5",
-      "title": "PM role(s) spotted: #### Product Manager",
-      "company": "Jumbotail",
-      "location": "See careers page",
-      "url": "https://www.jumbotail.com/careers",
-      "source": "Page watcher",
-      "salary": null,
-      "posted": null,
-      "tags": [
-        "careers page",
-        "verify on site"
-      ],
-      "first_seen": "2026-11-07T00:31:51.824787+00:00"
-    },
-    {
-      "id": "47dfa227bb609e45",
-      "title": "Senior Product Manager",
-      "company": "Coinbase",
-      "location": "Remote - USA",
-      "url": "https://www.coinbase.com/careers/positions/8360386?gh_jid=8360386",
-      "source": "Greenhouse",
-      "salary": null,
-      "posted": "2026-11-06",
       "tags": [],
       "first_seen": "2026-11-07T00:31:51.824787+00:00"
     },
