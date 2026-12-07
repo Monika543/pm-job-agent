@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-07T05:33:45.174975+00:00",
-  "count": 88,
+  "generated_at": "2026-12-07T18:01:28.051199+00:00",
+  "count": 87,
   "jobs": [
+    {
+      "id": "7bc3fad9f89bc673",
+      "title": "Senior Product Manager",
+      "company": "Coinbase",
+      "location": "Remote - India",
+      "url": "https://www.coinbase.com/careers/positions/8437953?gh_jid=8437953",
+      "source": "Greenhouse",
+      "salary": null,
+      "posted": "2026-12-07",
+      "tags": [],
+      "first_seen": "2026-12-07T18:01:28.051199+00:00"
+    },
     {
       "id": "f21a98f3ded11a55",
       "title": "Product Manager",
@@ -1008,18 +1020,6 @@
       "first_seen": "2026-09-15T18:38:36.864289+00:00"
     },
     {
-      "id": "e7d9f5192755babd",
-      "title": "Director of Product Management, Agentic Software Delivery",
-      "company": "GitLab",
-      "location": "Remote, United States",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8806017002",
-      "source": "Greenhouse",
-      "salary": null,
-      "posted": "2026-11-23",
-      "tags": [],
-      "first_seen": "2026-09-14T21:14:29.479906+00:00"
-    },
-    {
       "id": "dad8f6c58e007b6f",
       "title": "Staff Product Manager, Billing",
       "company": "Stripe",
@@ -1042,18 +1042,6 @@
       "posted": "2026-12-05",
       "tags": [],
       "first_seen": "2026-08-06T23:52:08.792183+00:00"
-    },
-    {
-      "id": "69315883598b1f9d",
-      "title": "Group Product Manager, Core Infrastructure & Reliability",
-      "company": "Coinbase",
-      "location": "Remote - USA",
-      "url": "https://www.coinbase.com/careers/positions/7997785?gh_jid=7997785",
-      "source": "Greenhouse",
-      "salary": null,
-      "posted": "2026-10-30",
-      "tags": [],
-      "first_seen": "2026-06-20T02:41:38.244448+00:00"
     },
     {
       "id": "a5bcd3c11a11bb4d",
