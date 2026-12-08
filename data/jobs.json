@@ -1,7 +1,49 @@
 {
-  "generated_at": "2026-12-08T06:56:43.053770+00:00",
-  "count": 86,
+  "generated_at": "2026-12-08T21:02:49.559690+00:00",
+  "count": 89,
   "jobs": [
+    {
+      "id": "7572870878e81e76",
+      "title": "Head of Product",
+      "company": "Impruvon",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-head-of-product-impruvon-1138706",
+      "source": "RemoteOK",
+      "salary": "$183,000\u2013$225,000",
+      "posted": "2026-12-07",
+      "tags": [
+        "product"
+      ],
+      "first_seen": "2026-12-08T21:02:49.559690+00:00"
+    },
+    {
+      "id": "9ceb187bd833393d",
+      "title": "Senior Product Manager",
+      "company": "Intermedia",
+      "location": "Europe",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-intermedia-1138704",
+      "source": "RemoteOK",
+      "salary": null,
+      "posted": "2026-12-07",
+      "tags": [
+        "product"
+      ],
+      "first_seen": "2026-12-08T21:02:49.559690+00:00"
+    },
+    {
+      "id": "201ccd5053f3ae75",
+      "title": "Sr. Product Manager - AI Builder",
+      "company": "Intermedia",
+      "location": "Europe",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-product-manager-ai-builder-intermedia-1138703",
+      "source": "RemoteOK",
+      "salary": null,
+      "posted": "2026-12-07",
+      "tags": [
+        "product"
+      ],
+      "first_seen": "2026-12-08T21:02:49.559690+00:00"
+    },
     {
       "id": "7a60e6775419da32",
       "title": "Senior Product Manager - International",
@@ -314,7 +356,7 @@
       "url": "https://www.coinbase.com/careers/positions/8396806?gh_jid=8396806",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-02",
+      "posted": "2026-12-08",
       "tags": [],
       "first_seen": "2026-11-25T16:35:16.011745+00:00"
     },
@@ -488,11 +530,11 @@
       "first_seen": "2026-11-21T10:30:17.157744+00:00"
     },
     {
-      "id": "ef976cc5081d84d2",
+      "id": "18cf3edc6718f965",
       "title": "Staff Product Manager, Agentic Ads Buying",
       "company": "Reddit",
       "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
       "source": "Greenhouse",
       "salary": null,
       "posted": "2026-12-05",
@@ -500,11 +542,11 @@
       "first_seen": "2026-11-21T01:53:59.632899+00:00"
     },
     {
-      "id": "18cf3edc6718f965",
+      "id": "ef976cc5081d84d2",
       "title": "Staff Product Manager, Agentic Ads Buying",
       "company": "Reddit",
       "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
       "source": "Greenhouse",
       "salary": null,
       "posted": "2026-12-05",
