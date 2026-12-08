@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-07T18:01:28.051199+00:00",
-  "count": 87,
+  "generated_at": "2026-12-08T06:56:43.053770+00:00",
+  "count": 86,
   "jobs": [
+    {
+      "id": "7a60e6775419da32",
+      "title": "Senior Product Manager - International",
+      "company": "Coinbase",
+      "location": "Remote - India",
+      "url": "https://www.coinbase.com/careers/positions/8437953?gh_jid=8437953",
+      "source": "Greenhouse",
+      "salary": null,
+      "posted": "2026-12-08",
+      "tags": [],
+      "first_seen": "2026-12-08T06:56:43.053770+00:00"
+    },
     {
       "id": "7bc3fad9f89bc673",
       "title": "Senior Product Manager",
@@ -675,7 +687,7 @@
       "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749341005",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-11-10",
+      "posted": "2026-12-08",
       "tags": [],
       "first_seen": "2026-11-10T14:02:51.306964+00:00"
     },
@@ -960,18 +972,6 @@
       "first_seen": "2026-10-02T00:22:52.703699+00:00"
     },
     {
-      "id": "7e3b19b4b6dcea69",
-      "title": "Senior Product Manager, Notifications",
-      "company": "Reddit",
-      "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8237639",
-      "source": "Greenhouse",
-      "salary": null,
-      "posted": "2026-12-02",
-      "tags": [],
-      "first_seen": "2026-10-01T20:01:08.754188+00:00"
-    },
-    {
       "id": "46b4afb01f5ff80b",
       "title": "Group Product Manager, Money Movement",
       "company": "Coinbase",
@@ -1006,18 +1006,6 @@
       "posted": "2026-11-19",
       "tags": [],
       "first_seen": "2026-09-18T17:58:58.417762+00:00"
-    },
-    {
-      "id": "165bedc06df1a2a7",
-      "title": "Product Manager II, Growth - Notifications",
-      "company": "Coinbase",
-      "location": "Remote - USA",
-      "url": "https://www.coinbase.com/careers/positions/8204571?gh_jid=8204571",
-      "source": "Greenhouse",
-      "salary": null,
-      "posted": "2026-12-04",
-      "tags": [],
-      "first_seen": "2026-09-15T18:38:36.864289+00:00"
     },
     {
       "id": "dad8f6c58e007b6f",
