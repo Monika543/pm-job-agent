@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-09T08:53:22.953272+00:00",
+  "generated_at": "2026-12-09T23:48:41.670892+00:00",
   "count": 89,
   "jobs": [
+    {
+      "id": "00673f757d581aaa",
+      "title": "Product Manager, Healthcare Platforms & Integrations",
+      "company": "Experian",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-product-manager-healthcare-platforms-integrations-experian-1138767",
+      "source": "RemoteOK",
+      "salary": "$92,562\u2013$160,440",
+      "posted": "2026-12-08",
+      "tags": [
+        "product"
+      ],
+      "first_seen": "2026-12-09T23:48:41.670892+00:00"
+    },
     {
       "id": "7572870878e81e76",
       "title": "Head of Product",
@@ -803,22 +817,6 @@
       "salary": null,
       "posted": "2026-11-23",
       "tags": [],
-      "first_seen": "2026-11-09T21:48:04.410277+00:00"
-    },
-    {
-      "id": "5216e16848c04f37",
-      "title": "Senior Product Manager",
-      "company": "Pencil",
-      "location": "EMEA",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-pencil-1137705",
-      "source": "RemoteOK",
-      "salary": null,
-      "posted": "2026-11-08",
-      "tags": [
-        "product manager",
-        "exec",
-        "design"
-      ],
       "first_seen": "2026-11-09T21:48:04.410277+00:00"
     },
     {
