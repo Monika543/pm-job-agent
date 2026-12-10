@@ -1,7 +1,67 @@
 {
-  "generated_at": "2026-12-09T23:48:41.670892+00:00",
-  "count": 89,
+  "generated_at": "2026-12-10T12:23:00.617536+00:00",
+  "count": 91,
   "jobs": [
+    {
+      "id": "250589d902bcb6cd",
+      "title": "Product Manager I",
+      "company": "Razorpay",
+      "location": "Bengaluru",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762435005",
+      "source": "Greenhouse",
+      "salary": null,
+      "posted": "2026-12-10",
+      "tags": [],
+      "first_seen": "2026-12-10T12:23:00.617536+00:00"
+    },
+    {
+      "id": "7c9d67637406f634",
+      "title": "Product Manager II",
+      "company": "Razorpay",
+      "location": "Bengaluru",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759463005",
+      "source": "Greenhouse",
+      "salary": null,
+      "posted": "2026-12-10",
+      "tags": [],
+      "first_seen": "2026-12-10T12:23:00.617536+00:00"
+    },
+    {
+      "id": "811a5c6d7770aaa5",
+      "title": "Product Manager II - Payment Methods",
+      "company": "Razorpay",
+      "location": "Bengaluru",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4727236005",
+      "source": "Greenhouse",
+      "salary": null,
+      "posted": "2026-12-10",
+      "tags": [],
+      "first_seen": "2026-12-10T12:23:00.617536+00:00"
+    },
+    {
+      "id": "0125c9335d84e087",
+      "title": "Product Manager II - POS",
+      "company": "Razorpay",
+      "location": "Bengaluru",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4715389005",
+      "source": "Greenhouse",
+      "salary": null,
+      "posted": "2026-12-10",
+      "tags": [],
+      "first_seen": "2026-12-10T12:23:00.617536+00:00"
+    },
+    {
+      "id": "67ff38693c8aee43",
+      "title": "Product Manager II - Voice AI",
+      "company": "Meesho",
+      "location": "Bangalore, Karnataka",
+      "url": "https://jobs.lever.co/meesho/b7a70580-e63c-4ea2-a6eb-d3a7053a86a6",
+      "source": "Lever",
+      "salary": null,
+      "posted": "2026-12-10",
+      "tags": [],
+      "first_seen": "2026-12-10T12:23:00.617536+00:00"
+    },
     {
       "id": "00673f757d581aaa",
       "title": "Product Manager, Healthcare Platforms & Integrations",
@@ -544,11 +604,11 @@
       "first_seen": "2026-11-21T10:30:17.157744+00:00"
     },
     {
-      "id": "ef976cc5081d84d2",
+      "id": "18cf3edc6718f965",
       "title": "Staff Product Manager, Agentic Ads Buying",
       "company": "Reddit",
       "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
       "source": "Greenhouse",
       "salary": null,
       "posted": "2026-12-05",
@@ -556,11 +616,11 @@
       "first_seen": "2026-11-21T01:53:59.632899+00:00"
     },
     {
-      "id": "18cf3edc6718f965",
+      "id": "ef976cc5081d84d2",
       "title": "Staff Product Manager, Agentic Ads Buying",
       "company": "Reddit",
       "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
       "source": "Greenhouse",
       "salary": null,
       "posted": "2026-12-05",
@@ -748,18 +808,6 @@
       "first_seen": "2026-11-10T14:02:51.306964+00:00"
     },
     {
-      "id": "e55c0e303e327494",
-      "title": "Product Manager II",
-      "company": "Razorpay",
-      "location": "Bengaluru",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4751768005",
-      "source": "Greenhouse",
-      "salary": null,
-      "posted": "2026-11-25",
-      "tags": [],
-      "first_seen": "2026-11-10T05:29:23.023974+00:00"
-    },
-    {
       "id": "8cd0949fced213e1",
       "title": "Product Manager II, Payment Experiences",
       "company": "Coinbase",
@@ -768,30 +816,6 @@
       "source": "Greenhouse",
       "salary": null,
       "posted": "2026-12-02",
-      "tags": [],
-      "first_seen": "2026-11-10T05:29:23.023974+00:00"
-    },
-    {
-      "id": "9300ccde4467dd87",
-      "title": "Product Manager II",
-      "company": "Razorpay",
-      "location": "Bengaluru",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749335005",
-      "source": "Greenhouse",
-      "salary": null,
-      "posted": "2026-11-09",
-      "tags": [],
-      "first_seen": "2026-11-10T05:29:23.023974+00:00"
-    },
-    {
-      "id": "4a5af9c0e0abe692",
-      "title": "Senior Product Manager",
-      "company": "Razorpay",
-      "location": "Bengaluru",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749337005",
-      "source": "Greenhouse",
-      "salary": null,
-      "posted": "2026-11-09",
       "tags": [],
       "first_seen": "2026-11-10T05:29:23.023974+00:00"
     },
