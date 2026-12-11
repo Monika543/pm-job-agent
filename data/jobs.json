@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-12-10T12:23:00.617536+00:00",
-  "count": 91,
+  "generated_at": "2026-12-11T07:23:54.302570+00:00",
+  "count": 92,
   "jobs": [
+    {
+      "id": "e91d3cdb11ccd1a4",
+      "title": "Forward Deployed Product Manager New Verticals",
+      "company": "Midstream Health",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-forward-deployed-product-manager-new-verticals-midstream-health-1138826",
+      "source": "RemoteOK",
+      "salary": null,
+      "posted": "2026-12-10",
+      "tags": [
+        "product manager",
+        "exec",
+        "sys admin"
+      ],
+      "first_seen": "2026-12-11T07:23:54.302570+00:00"
+    },
+    {
+      "id": "cede63014fe51217",
+      "title": "Senior Product Manager, Billing Engine & Platforms Monetization",
+      "company": "GitLab",
+      "location": "Remote, United Kingdom; Remote, United States",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8845483002",
+      "source": "Greenhouse",
+      "salary": null,
+      "posted": "2026-12-10",
+      "tags": [],
+      "first_seen": "2026-12-11T07:23:54.302570+00:00"
+    },
     {
       "id": "250589d902bcb6cd",
       "title": "Product Manager I",
@@ -604,18 +632,6 @@
       "first_seen": "2026-11-21T10:30:17.157744+00:00"
     },
     {
-      "id": "18cf3edc6718f965",
-      "title": "Staff Product Manager, Agentic Ads Buying",
-      "company": "Reddit",
-      "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
-      "source": "Greenhouse",
-      "salary": null,
-      "posted": "2026-12-05",
-      "tags": [],
-      "first_seen": "2026-11-21T01:53:59.632899+00:00"
-    },
-    {
       "id": "ef976cc5081d84d2",
       "title": "Staff Product Manager, Agentic Ads Buying",
       "company": "Reddit",
@@ -623,7 +639,19 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-05",
+      "posted": "2026-12-10",
+      "tags": [],
+      "first_seen": "2026-11-21T01:53:59.632899+00:00"
+    },
+    {
+      "id": "18cf3edc6718f965",
+      "title": "Staff Product Manager, Agentic Ads Buying",
+      "company": "Reddit",
+      "location": "Remote - United States",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
+      "source": "Greenhouse",
+      "salary": null,
+      "posted": "2026-12-10",
       "tags": [],
       "first_seen": "2026-11-21T01:53:59.632899+00:00"
     },
@@ -851,7 +879,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8359289",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-05",
+      "posted": "2026-12-10",
       "tags": [],
       "first_seen": "2026-11-07T00:31:51.824787+00:00"
     },
@@ -1048,18 +1076,6 @@
       "first_seen": "2026-09-26T18:11:43.597568+00:00"
     },
     {
-      "id": "608c7b12d450e6f8",
-      "title": "Staff Product Manager, Payments Intelligence",
-      "company": "Stripe",
-      "location": "NYC, SF, Seattle, US - Remote",
-      "url": "https://stripe.com/jobs/search?gh_jid=8209996",
-      "source": "Greenhouse",
-      "salary": null,
-      "posted": "2026-11-19",
-      "tags": [],
-      "first_seen": "2026-09-21T15:31:51.768995+00:00"
-    },
-    {
       "id": "5eed248db1627675",
       "title": "Staff Product Manager, Sail Core",
       "company": "Stripe",
@@ -1091,7 +1107,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8075185",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-05",
+      "posted": "2026-12-10",
       "tags": [],
       "first_seen": "2026-08-06T23:52:08.792183+00:00"
     },
