@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T07:23:54.302570+00:00",
-  "count": 92,
+  "generated_at": "2026-12-12T02:01:26.969609+00:00",
+  "count": 91,
   "jobs": [
     {
       "id": "e91d3cdb11ccd1a4",
@@ -29,18 +29,6 @@
       "posted": "2026-12-10",
       "tags": [],
       "first_seen": "2026-12-11T07:23:54.302570+00:00"
-    },
-    {
-      "id": "250589d902bcb6cd",
-      "title": "Product Manager I",
-      "company": "Razorpay",
-      "location": "Bengaluru",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762435005",
-      "source": "Greenhouse",
-      "salary": null,
-      "posted": "2026-12-10",
-      "tags": [],
-      "first_seen": "2026-12-10T12:23:00.617536+00:00"
     },
     {
       "id": "7c9d67637406f634",
@@ -85,6 +73,18 @@
       "location": "Bangalore, Karnataka",
       "url": "https://jobs.lever.co/meesho/b7a70580-e63c-4ea2-a6eb-d3a7053a86a6",
       "source": "Lever",
+      "salary": null,
+      "posted": "2026-12-10",
+      "tags": [],
+      "first_seen": "2026-12-10T12:23:00.617536+00:00"
+    },
+    {
+      "id": "250589d902bcb6cd",
+      "title": "Product Manager I",
+      "company": "Razorpay",
+      "location": "Bengaluru",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762435005",
+      "source": "Greenhouse",
       "salary": null,
       "posted": "2026-12-10",
       "tags": [],
@@ -632,18 +632,6 @@
       "first_seen": "2026-11-21T10:30:17.157744+00:00"
     },
     {
-      "id": "ef976cc5081d84d2",
-      "title": "Staff Product Manager, Agentic Ads Buying",
-      "company": "Reddit",
-      "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
-      "source": "Greenhouse",
-      "salary": null,
-      "posted": "2026-12-10",
-      "tags": [],
-      "first_seen": "2026-11-21T01:53:59.632899+00:00"
-    },
-    {
       "id": "18cf3edc6718f965",
       "title": "Staff Product Manager, Agentic Ads Buying",
       "company": "Reddit",
@@ -651,7 +639,19 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-10",
+      "posted": "2026-12-11",
+      "tags": [],
+      "first_seen": "2026-11-21T01:53:59.632899+00:00"
+    },
+    {
+      "id": "ef976cc5081d84d2",
+      "title": "Staff Product Manager, Agentic Ads Buying",
+      "company": "Reddit",
+      "location": "Remote - United States",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
+      "source": "Greenhouse",
+      "salary": null,
+      "posted": "2026-12-11",
       "tags": [],
       "first_seen": "2026-11-21T01:53:59.632899+00:00"
     },
@@ -879,7 +879,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8359289",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-10",
+      "posted": "2026-12-11",
       "tags": [],
       "first_seen": "2026-11-07T00:31:51.824787+00:00"
     },
@@ -904,18 +904,6 @@
       "source": "Greenhouse",
       "salary": null,
       "posted": "2026-12-02",
-      "tags": [],
-      "first_seen": "2026-11-06T01:18:11.797042+00:00"
-    },
-    {
-      "id": "4138373be30d8ab4",
-      "title": "Director of Product Management, Platforms",
-      "company": "GitLab",
-      "location": "Remote, United States",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8893054002",
-      "source": "Greenhouse",
-      "salary": null,
-      "posted": "2026-11-23",
       "tags": [],
       "first_seen": "2026-11-06T01:18:11.797042+00:00"
     },
@@ -1107,7 +1095,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8075185",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-10",
+      "posted": "2026-12-11",
       "tags": [],
       "first_seen": "2026-08-06T23:52:08.792183+00:00"
     },
