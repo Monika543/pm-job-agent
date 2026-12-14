@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-14T00:22:51.382315+00:00",
-  "count": 88,
+  "generated_at": "2026-12-14T18:16:56.252125+00:00",
+  "count": 89,
   "jobs": [
+    {
+      "id": "4a5af9c0e0abe692",
+      "title": "Senior Product Manager",
+      "company": "Razorpay",
+      "location": "Bengaluru",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749337005",
+      "source": "Greenhouse",
+      "salary": null,
+      "posted": "2026-12-14",
+      "tags": [],
+      "first_seen": "2026-12-14T18:16:56.252125+00:00"
+    },
     {
       "id": "e91d3cdb11ccd1a4",
       "title": "Forward Deployed Product Manager New Verticals",
@@ -154,7 +166,7 @@
       "url": "https://www.coinbase.com/careers/positions/8437953?gh_jid=8437953",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-08",
+      "posted": "2026-12-14",
       "tags": [],
       "first_seen": "2026-12-08T06:56:43.053770+00:00"
     },
@@ -308,7 +320,7 @@
       "url": "https://www.coinbase.com/careers/positions/8258909?gh_jid=8258909",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-03",
+      "posted": "2026-12-14",
       "tags": [],
       "first_seen": "2026-12-03T01:23:43.906110+00:00"
     },
@@ -783,7 +795,7 @@
       "url": "https://www.coinbase.com/careers/positions/8374607?gh_jid=8374607",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-03",
+      "posted": "2026-12-14",
       "tags": [],
       "first_seen": "2026-11-10T21:07:32.214371+00:00"
     },
@@ -819,7 +831,7 @@
       "url": "https://www.coinbase.com/careers/positions/8360386?gh_jid=8360386",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-11-09",
+      "posted": "2026-12-14",
       "tags": [],
       "first_seen": "2026-11-09T21:48:04.410277+00:00"
     },
@@ -891,7 +903,7 @@
       "url": "https://www.coinbase.com/careers/positions/8348406?gh_jid=8348406",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-11-03",
+      "posted": "2026-12-14",
       "tags": [],
       "first_seen": "2026-11-03T20:43:01.385985+00:00"
     },
@@ -987,7 +999,7 @@
       "url": "https://www.coinbase.com/careers/positions/8259870?gh_jid=8259870",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-10-30",
+      "posted": "2026-12-14",
       "tags": [],
       "first_seen": "2026-10-07T00:16:53.454349+00:00"
     },
