@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T07:13:55.335626+00:00",
-  "count": 91,
+  "generated_at": "2026-12-14T00:22:51.382315+00:00",
+  "count": 88,
   "jobs": [
     {
       "id": "e91d3cdb11ccd1a4",
@@ -639,7 +639,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-12",
+      "posted": "2026-12-13",
       "tags": [],
       "first_seen": "2026-11-21T01:53:59.632899+00:00"
     },
@@ -651,7 +651,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-12",
+      "posted": "2026-12-13",
       "tags": [],
       "first_seen": "2026-11-21T01:53:59.632899+00:00"
     },
@@ -738,42 +738,6 @@
       "posted": "2026-11-19",
       "tags": [],
       "first_seen": "2026-11-16T21:28:27.476639+00:00"
-    },
-    {
-      "id": "72a6e1e2887c8115",
-      "title": "Product Manager I - International",
-      "company": "Coinbase",
-      "location": "Remote - Singapore",
-      "url": "https://www.coinbase.com/careers/positions/8382331?gh_jid=8382331",
-      "source": "Greenhouse",
-      "salary": null,
-      "posted": "2026-11-13",
-      "tags": [],
-      "first_seen": "2026-11-13T21:06:46.876713+00:00"
-    },
-    {
-      "id": "679a95f804ffa797",
-      "title": "Product Manager I",
-      "company": "Coinbase",
-      "location": "Remote - Singapore",
-      "url": "https://www.coinbase.com/careers/positions/8382331?gh_jid=8382331",
-      "source": "Greenhouse",
-      "salary": null,
-      "posted": "2026-11-13",
-      "tags": [],
-      "first_seen": "2026-11-13T13:43:11.751938+00:00"
-    },
-    {
-      "id": "bde7dbc911769528",
-      "title": "Product Manager I",
-      "company": "Coinbase",
-      "location": "Remote - India",
-      "url": "https://www.coinbase.com/careers/positions/8382332?gh_jid=8382332",
-      "source": "Greenhouse",
-      "salary": null,
-      "posted": "2026-11-13",
-      "tags": [],
-      "first_seen": "2026-11-13T13:43:11.751938+00:00"
     },
     {
       "id": "9b0c793e05c6a3b9",
@@ -879,7 +843,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8359289",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-12",
+      "posted": "2026-12-13",
       "tags": [],
       "first_seen": "2026-11-07T00:31:51.824787+00:00"
     },
@@ -1095,7 +1059,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8075185",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-12",
+      "posted": "2026-12-13",
       "tags": [],
       "first_seen": "2026-08-06T23:52:08.792183+00:00"
     },
