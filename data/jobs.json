@@ -1,7 +1,69 @@
 {
-  "generated_at": "2026-12-15T15:11:29.218414+00:00",
-  "count": 89,
+  "generated_at": "2026-12-16T08:17:06.728183+00:00",
+  "count": 94,
   "jobs": [
+    {
+      "id": "a081787797c22d07",
+      "title": "Product Owner, Integrations",
+      "company": "agiloft",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-product-owner-integrations-agiloft-1138963",
+      "source": "RemoteOK",
+      "salary": null,
+      "posted": "2026-12-15",
+      "tags": [
+        "product"
+      ],
+      "first_seen": "2026-12-16T08:17:06.728183+00:00"
+    },
+    {
+      "id": "53c2eb4abfc005a7",
+      "title": "Product Manager II",
+      "company": "Razorpay",
+      "location": "Bengaluru",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759465005",
+      "source": "Greenhouse",
+      "salary": null,
+      "posted": "2026-12-16",
+      "tags": [],
+      "first_seen": "2026-12-16T08:17:06.728183+00:00"
+    },
+    {
+      "id": "a909eb66aa5619ba",
+      "title": "Product Manager II - Payment Platforms",
+      "company": "Razorpay",
+      "location": "Bengaluru",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749335005",
+      "source": "Greenhouse",
+      "salary": null,
+      "posted": "2026-12-16",
+      "tags": [],
+      "first_seen": "2026-12-16T08:17:06.728183+00:00"
+    },
+    {
+      "id": "bc95de8b3779213b",
+      "title": "Staff Product Manager, AI Custom Models",
+      "company": "GitLab",
+      "location": "Remote, United States",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8982284002",
+      "source": "Greenhouse",
+      "salary": null,
+      "posted": "2026-12-15",
+      "tags": [],
+      "first_seen": "2026-12-16T08:17:06.728183+00:00"
+    },
+    {
+      "id": "ab05993b055b5a70",
+      "title": "Staff Product Manager, Authentication",
+      "company": "GitLab",
+      "location": "Remote, United Kingdom",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8987324002",
+      "source": "Greenhouse",
+      "salary": null,
+      "posted": "2026-12-15",
+      "tags": [],
+      "first_seen": "2026-12-16T08:17:06.728183+00:00"
+    },
     {
       "id": "4a5af9c0e0abe692",
       "title": "Senior Product Manager",
@@ -67,24 +129,24 @@
       "first_seen": "2026-12-10T12:23:00.617536+00:00"
     },
     {
-      "id": "0125c9335d84e087",
-      "title": "Product Manager II - POS",
-      "company": "Razorpay",
-      "location": "Bengaluru",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4715389005",
-      "source": "Greenhouse",
-      "salary": null,
-      "posted": "2026-12-10",
-      "tags": [],
-      "first_seen": "2026-12-10T12:23:00.617536+00:00"
-    },
-    {
       "id": "67ff38693c8aee43",
       "title": "Product Manager II - Voice AI",
       "company": "Meesho",
       "location": "Bangalore, Karnataka",
       "url": "https://jobs.lever.co/meesho/b7a70580-e63c-4ea2-a6eb-d3a7053a86a6",
       "source": "Lever",
+      "salary": null,
+      "posted": "2026-12-10",
+      "tags": [],
+      "first_seen": "2026-12-10T12:23:00.617536+00:00"
+    },
+    {
+      "id": "0125c9335d84e087",
+      "title": "Product Manager II - POS",
+      "company": "Razorpay",
+      "location": "Bengaluru",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4715389005",
+      "source": "Greenhouse",
       "salary": null,
       "posted": "2026-12-10",
       "tags": [],
@@ -272,7 +334,7 @@
       "url": "https://stripe.com/jobs/search?gh_jid=8447249",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-04",
+      "posted": "2026-12-15",
       "tags": [],
       "first_seen": "2026-12-04T22:15:44.214343+00:00"
     },
@@ -332,7 +394,7 @@
       "url": "https://stripe.com/jobs/search?gh_jid=8422270",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-01",
+      "posted": "2026-12-15",
       "tags": [],
       "first_seen": "2026-12-02T00:49:31.365938+00:00"
     },
@@ -356,7 +418,7 @@
       "url": "https://stripe.com/jobs/search?gh_jid=8165265",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-11-30",
+      "posted": "2026-12-15",
       "tags": [],
       "first_seen": "2026-12-01T05:20:36.623516+00:00"
     },
@@ -509,7 +571,7 @@
       "url": "https://stripe.com/jobs/search?gh_jid=8414351",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-11-24",
+      "posted": "2026-12-15",
       "tags": [],
       "first_seen": "2026-11-24T19:50:06.643382+00:00"
     },
@@ -521,7 +583,7 @@
       "url": "https://stripe.com/jobs/search?gh_jid=7517535",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-11-24",
+      "posted": "2026-12-15",
       "tags": [],
       "first_seen": "2026-11-24T19:50:06.643382+00:00"
     },
@@ -545,7 +607,7 @@
       "url": "https://stripe.com/jobs/search?gh_jid=8332341",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-11-23",
+      "posted": "2026-12-15",
       "tags": [],
       "first_seen": "2026-11-23T23:09:51.156207+00:00"
     },
@@ -644,11 +706,11 @@
       "first_seen": "2026-11-21T10:30:17.157744+00:00"
     },
     {
-      "id": "ef976cc5081d84d2",
+      "id": "18cf3edc6718f965",
       "title": "Staff Product Manager, Agentic Ads Buying",
       "company": "Reddit",
       "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
       "source": "Greenhouse",
       "salary": null,
       "posted": "2026-12-13",
@@ -656,11 +718,11 @@
       "first_seen": "2026-11-21T01:53:59.632899+00:00"
     },
     {
-      "id": "18cf3edc6718f965",
+      "id": "ef976cc5081d84d2",
       "title": "Staff Product Manager, Agentic Ads Buying",
       "company": "Reddit",
       "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
       "source": "Greenhouse",
       "salary": null,
       "posted": "2026-12-13",
@@ -783,7 +845,7 @@
       "url": "https://stripe.com/jobs/search?gh_jid=8381041",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-11-19",
+      "posted": "2026-12-15",
       "tags": [],
       "first_seen": "2026-11-11T21:40:32.649508+00:00"
     },
@@ -891,7 +953,7 @@
       "url": "https://stripe.com/jobs/search?gh_jid=7812856",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-11-19",
+      "posted": "2026-12-15",
       "tags": [],
       "first_seen": "2026-11-04T19:10:45.719304+00:00"
     },
@@ -963,7 +1025,7 @@
       "url": "https://stripe.com/jobs/search?gh_jid=8301646",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-11-19",
+      "posted": "2026-12-15",
       "tags": [],
       "first_seen": "2026-10-21T19:02:59.522501+00:00"
     },
@@ -975,7 +1037,7 @@
       "url": "https://stripe.com/jobs/search?gh_jid=8306158",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-11-19",
+      "posted": "2026-12-15",
       "tags": [],
       "first_seen": "2026-10-21T19:02:59.522501+00:00"
     },
@@ -1011,7 +1073,7 @@
       "url": "https://stripe.com/jobs/search?gh_jid=8140438",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-11-19",
+      "posted": "2026-12-15",
       "tags": [],
       "first_seen": "2026-10-02T17:10:28.285213+00:00"
     },
@@ -1047,7 +1109,7 @@
       "url": "https://stripe.com/jobs/search?gh_jid=7913698",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-11-19",
+      "posted": "2026-12-15",
       "tags": [],
       "first_seen": "2026-09-18T17:58:58.417762+00:00"
     },
@@ -1059,7 +1121,7 @@
       "url": "https://stripe.com/jobs/search?gh_jid=7983725",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-11-19",
+      "posted": "2026-12-15",
       "tags": [],
       "first_seen": "2026-08-21T18:25:32.900556+00:00"
     },
@@ -1083,7 +1145,7 @@
       "url": "https://stripe.com/jobs/search?gh_jid=7392697",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-11-19",
+      "posted": "2026-12-15",
       "tags": [],
       "first_seen": "2026-06-17T17:47:13.036200+00:00"
     },
