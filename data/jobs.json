@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-17T17:29:07.682525+00:00",
-  "count": 93,
+  "generated_at": "2026-12-17T21:40:15.650231+00:00",
+  "count": 95,
   "jobs": [
+    {
+      "id": "1a73bdb5dd80bd51",
+      "title": "Senior Product Manager, Derivatives",
+      "company": "Coinbase",
+      "location": "Remote - USA",
+      "url": "https://www.coinbase.com/careers/positions/8498908?gh_jid=8498908",
+      "source": "Greenhouse",
+      "salary": null,
+      "posted": "2026-12-17",
+      "tags": [],
+      "first_seen": "2026-12-17T21:40:15.650231+00:00"
+    },
+    {
+      "id": "173d019d1fc915b3",
+      "title": "Senior Product Manager, Authentication",
+      "company": "GitLab",
+      "location": "Remote, United Kingdom",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8987324002",
+      "source": "Greenhouse",
+      "salary": null,
+      "posted": "2026-12-17",
+      "tags": [],
+      "first_seen": "2026-12-17T21:40:15.650231+00:00"
+    },
     {
       "id": "b2e495070e3c2b73",
       "title": "Product Manager I",
@@ -730,11 +754,11 @@
       "first_seen": "2026-11-21T10:30:17.157744+00:00"
     },
     {
-      "id": "18cf3edc6718f965",
+      "id": "ef976cc5081d84d2",
       "title": "Staff Product Manager, Agentic Ads Buying",
       "company": "Reddit",
       "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
       "source": "Greenhouse",
       "salary": null,
       "posted": "2026-12-13",
@@ -742,11 +766,11 @@
       "first_seen": "2026-11-21T01:53:59.632899+00:00"
     },
     {
-      "id": "ef976cc5081d84d2",
+      "id": "18cf3edc6718f965",
       "title": "Staff Product Manager, Agentic Ads Buying",
       "company": "Reddit",
       "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
       "source": "Greenhouse",
       "salary": null,
       "posted": "2026-12-13",
