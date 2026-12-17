@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T19:14:05.912585+00:00",
-  "count": 94,
+  "generated_at": "2026-12-17T01:39:46.161519+00:00",
+  "count": 93,
   "jobs": [
     {
       "id": "a081787797c22d07",
@@ -800,18 +800,6 @@
       "posted": "2026-11-17",
       "tags": [],
       "first_seen": "2026-11-17T15:26:30.648143+00:00"
-    },
-    {
-      "id": "2837b0a391f7401d",
-      "title": "Product Manager, Finance Operations",
-      "company": "Stripe",
-      "location": "US-Remote",
-      "url": "https://stripe.com/jobs/search?gh_jid=8393939",
-      "source": "Greenhouse",
-      "salary": null,
-      "posted": "2026-11-19",
-      "tags": [],
-      "first_seen": "2026-11-16T21:28:27.476639+00:00"
     },
     {
       "id": "9b0c793e05c6a3b9",
