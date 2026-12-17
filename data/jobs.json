@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T09:06:11.810205+00:00",
-  "count": 95,
+  "generated_at": "2026-12-17T17:29:07.682525+00:00",
+  "count": 93,
   "jobs": [
     {
       "id": "b2e495070e3c2b73",
@@ -730,11 +730,11 @@
       "first_seen": "2026-11-21T10:30:17.157744+00:00"
     },
     {
-      "id": "ef976cc5081d84d2",
+      "id": "18cf3edc6718f965",
       "title": "Staff Product Manager, Agentic Ads Buying",
       "company": "Reddit",
       "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
       "source": "Greenhouse",
       "salary": null,
       "posted": "2026-12-13",
@@ -742,11 +742,11 @@
       "first_seen": "2026-11-21T01:53:59.632899+00:00"
     },
     {
-      "id": "18cf3edc6718f965",
+      "id": "ef976cc5081d84d2",
       "title": "Staff Product Manager, Agentic Ads Buying",
       "company": "Reddit",
       "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
       "source": "Greenhouse",
       "salary": null,
       "posted": "2026-12-13",
@@ -800,30 +800,6 @@
       "posted": "2026-11-18",
       "tags": [],
       "first_seen": "2026-11-18T19:48:17.859829+00:00"
-    },
-    {
-      "id": "24add47c896c4307",
-      "title": "Product Manager I",
-      "company": "Meesho",
-      "location": "Bangalore, Karnataka",
-      "url": "https://jobs.lever.co/meesho/1c0052a9-6664-4602-9aad-0e250d9c0980",
-      "source": "Lever",
-      "salary": null,
-      "posted": "2026-11-03",
-      "tags": [],
-      "first_seen": "2026-11-17T15:26:30.648143+00:00"
-    },
-    {
-      "id": "925aa65877c3e4d7",
-      "title": "Senior Product Manager",
-      "company": "Meesho",
-      "location": "Bangalore, Karnataka",
-      "url": "https://jobs.lever.co/meesho/19954b1f-3bbc-44b6-b836-65c0f854953b",
-      "source": "Lever",
-      "salary": null,
-      "posted": "2026-11-17",
-      "tags": [],
-      "first_seen": "2026-11-17T15:26:30.648143+00:00"
     },
     {
       "id": "9b0c793e05c6a3b9",
