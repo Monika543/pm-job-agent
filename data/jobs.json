@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-17T21:40:15.650231+00:00",
+  "generated_at": "2026-12-18T03:29:15.502426+00:00",
   "count": 95,
   "jobs": [
+    {
+      "id": "7af3bf5f9ad3bdc1",
+      "title": "Senior Product Manager, Ads Ranking",
+      "company": "Reddit",
+      "location": "Remote - United States",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8316020",
+      "source": "Greenhouse",
+      "salary": null,
+      "posted": "2026-12-17",
+      "tags": [],
+      "first_seen": "2026-12-18T03:29:15.502426+00:00"
+    },
     {
       "id": "1a73bdb5dd80bd51",
       "title": "Senior Product Manager, Derivatives",
@@ -992,18 +1004,6 @@
       "posted": "2026-11-08",
       "tags": [],
       "first_seen": "2026-10-26T15:40:48.014908+00:00"
-    },
-    {
-      "id": "21b8f05c1c18a136",
-      "title": "Senior Product Manager, Switchboard",
-      "company": "GitLab",
-      "location": "Remote, United States",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8894806002",
-      "source": "Greenhouse",
-      "salary": null,
-      "posted": "2026-11-23",
-      "tags": [],
-      "first_seen": "2026-10-23T23:41:37.972657+00:00"
     },
     {
       "id": "8b2eb0ea64f5e2d6",
