@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-18T11:50:11.102421+00:00",
-  "count": 96,
+  "generated_at": "2026-12-18T17:12:11.042084+00:00",
+  "count": 97,
   "jobs": [
+    {
+      "id": "bcc98d12be956d86",
+      "title": "Senior Product Manager - AI Services",
+      "company": "CDW",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-ai-services-cdw-1139108",
+      "source": "RemoteOK",
+      "salary": null,
+      "posted": "2026-12-17",
+      "tags": [
+        "product"
+      ],
+      "first_seen": "2026-12-18T17:12:11.042084+00:00"
+    },
     {
       "id": "9bdea0574e669de5",
       "title": "Staff Product Manager - Continuous Deployment",
@@ -778,11 +792,11 @@
       "first_seen": "2026-11-21T10:30:17.157744+00:00"
     },
     {
-      "id": "ef976cc5081d84d2",
+      "id": "18cf3edc6718f965",
       "title": "Staff Product Manager, Agentic Ads Buying",
       "company": "Reddit",
       "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
       "source": "Greenhouse",
       "salary": null,
       "posted": "2026-12-13",
@@ -790,11 +804,11 @@
       "first_seen": "2026-11-21T01:53:59.632899+00:00"
     },
     {
-      "id": "18cf3edc6718f965",
+      "id": "ef976cc5081d84d2",
       "title": "Staff Product Manager, Agentic Ads Buying",
       "company": "Reddit",
       "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
       "source": "Greenhouse",
       "salary": null,
       "posted": "2026-12-13",
