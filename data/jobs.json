@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-18T03:29:15.502426+00:00",
-  "count": 95,
+  "generated_at": "2026-12-18T11:50:11.102421+00:00",
+  "count": 96,
   "jobs": [
+    {
+      "id": "9bdea0574e669de5",
+      "title": "Staff Product Manager - Continuous Deployment",
+      "company": "GitLab",
+      "location": "Bangalore, India",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8982507002",
+      "source": "Greenhouse",
+      "salary": null,
+      "posted": "2026-12-18",
+      "tags": [],
+      "first_seen": "2026-12-18T11:50:11.102421+00:00"
+    },
     {
       "id": "7af3bf5f9ad3bdc1",
       "title": "Senior Product Manager, Ads Ranking",
