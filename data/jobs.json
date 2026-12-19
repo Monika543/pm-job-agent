@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:18:04.015743+00:00",
+  "generated_at": "2026-12-19T16:20:48.585233+00:00",
   "count": 95,
   "jobs": [
     {
@@ -89,20 +89,6 @@
       "first_seen": "2026-12-17T09:06:11.810205+00:00"
     },
     {
-      "id": "a081787797c22d07",
-      "title": "Product Owner, Integrations",
-      "company": "agiloft",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-product-owner-integrations-agiloft-1138963",
-      "source": "RemoteOK",
-      "salary": null,
-      "posted": "2026-12-15",
-      "tags": [
-        "product"
-      ],
-      "first_seen": "2026-12-16T08:17:06.728183+00:00"
-    },
-    {
       "id": "53c2eb4abfc005a7",
       "title": "Product Manager II",
       "company": "Razorpay",
@@ -136,6 +122,20 @@
       "salary": null,
       "posted": "2026-12-18",
       "tags": [],
+      "first_seen": "2026-12-16T08:17:06.728183+00:00"
+    },
+    {
+      "id": "a081787797c22d07",
+      "title": "Product Owner, Integrations",
+      "company": "agiloft",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-product-owner-integrations-agiloft-1138963",
+      "source": "RemoteOK",
+      "salary": null,
+      "posted": "2026-12-15",
+      "tags": [
+        "product"
+      ],
       "first_seen": "2026-12-16T08:17:06.728183+00:00"
     },
     {
@@ -792,11 +792,11 @@
       "first_seen": "2026-11-21T10:30:17.157744+00:00"
     },
     {
-      "id": "18cf3edc6718f965",
+      "id": "ef976cc5081d84d2",
       "title": "Staff Product Manager, Agentic Ads Buying",
       "company": "Reddit",
       "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
       "source": "Greenhouse",
       "salary": null,
       "posted": "2026-12-13",
@@ -804,11 +804,11 @@
       "first_seen": "2026-11-21T01:53:59.632899+00:00"
     },
     {
-      "id": "ef976cc5081d84d2",
+      "id": "18cf3edc6718f965",
       "title": "Staff Product Manager, Agentic Ads Buying",
       "company": "Reddit",
       "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
       "source": "Greenhouse",
       "salary": null,
       "posted": "2026-12-13",
