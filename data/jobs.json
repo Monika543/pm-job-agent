@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T03:24:08.783158+00:00",
-  "count": 96,
+  "generated_at": "2026-12-19T11:18:04.015743+00:00",
+  "count": 95,
   "jobs": [
     {
       "id": "bcc98d12be956d86",
@@ -792,11 +792,11 @@
       "first_seen": "2026-11-21T10:30:17.157744+00:00"
     },
     {
-      "id": "ef976cc5081d84d2",
+      "id": "18cf3edc6718f965",
       "title": "Staff Product Manager, Agentic Ads Buying",
       "company": "Reddit",
       "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
       "source": "Greenhouse",
       "salary": null,
       "posted": "2026-12-13",
@@ -804,11 +804,11 @@
       "first_seen": "2026-11-21T01:53:59.632899+00:00"
     },
     {
-      "id": "18cf3edc6718f965",
+      "id": "ef976cc5081d84d2",
       "title": "Staff Product Manager, Agentic Ads Buying",
       "company": "Reddit",
       "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
       "source": "Greenhouse",
       "salary": null,
       "posted": "2026-12-13",
@@ -838,18 +838,6 @@
       "posted": "2026-07-02",
       "tags": [],
       "first_seen": "2026-11-20T10:46:39.450039+00:00"
-    },
-    {
-      "id": "357d942313e8ccbe",
-      "title": "Product Manager II - DAU Labs",
-      "company": "Meesho",
-      "location": "Bangalore, Karnataka",
-      "url": "https://jobs.lever.co/meesho/ee1aa9f3-e5a1-4488-93fb-963127eebe0c",
-      "source": "Lever",
-      "salary": null,
-      "posted": "2026-11-16",
-      "tags": [],
-      "first_seen": "2026-11-19T10:58:23.981147+00:00"
     },
     {
       "id": "9b0c793e05c6a3b9",
