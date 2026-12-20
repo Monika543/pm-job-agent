@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T16:36:00.337242+00:00",
-  "count": 96,
+  "generated_at": "2026-12-20T20:57:30.286336+00:00",
+  "count": 95,
   "jobs": [
     {
       "id": "39235ddd454c244f",
@@ -828,18 +828,6 @@
       "posted": "2026-12-20",
       "tags": [],
       "first_seen": "2026-11-21T01:53:59.632899+00:00"
-    },
-    {
-      "id": "927ee5fb70d001a4",
-      "title": "Senior Product Manager, Salesforce CRM",
-      "company": "GitLab",
-      "location": "Remote, United States",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8855883002",
-      "source": "Greenhouse",
-      "salary": null,
-      "posted": "2026-11-20",
-      "tags": [],
-      "first_seen": "2026-11-20T19:28:43.445933+00:00"
     },
     {
       "id": "b75d5f4aa1cbfe6c",
