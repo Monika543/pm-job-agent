@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-22T09:44:02.185639+00:00",
-  "count": 94,
+  "generated_at": "2026-12-22T18:35:21.761705+00:00",
+  "count": 96,
   "jobs": [
+    {
+      "id": "795ded6560b604f0",
+      "title": "Senior Product Manager, Workforce Management & Staff Competency",
+      "company": "Hi Rasmus",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-workforce-management-staff-competency-hi-rasmus-1139361",
+      "source": "RemoteOK",
+      "salary": "$135,000\u2013$150,000",
+      "posted": "2026-12-21",
+      "tags": [
+        "product"
+      ],
+      "first_seen": "2026-12-22T18:35:21.761705+00:00"
+    },
+    {
+      "id": "db5c5a7b8789daab",
+      "title": "Senior Product Manager",
+      "company": "Netomi",
+      "location": "Remote - India",
+      "url": "https://jobs.lever.co/netomi/394447dc-b950-40bb-b4f1-a500cec31607",
+      "source": "Lever",
+      "salary": null,
+      "posted": "2026-12-22",
+      "tags": [],
+      "first_seen": "2026-12-22T18:35:21.761705+00:00"
+    },
     {
       "id": "6d78e24f9a621a5b",
       "title": "Senior Product Manager",
@@ -22,7 +48,7 @@
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8987314002",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-21",
+      "posted": "2026-12-22",
       "tags": [],
       "first_seen": "2026-12-22T02:29:56.871341+00:00"
     },
@@ -62,7 +88,7 @@
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8993229002",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-21",
+      "posted": "2026-12-22",
       "tags": [],
       "first_seen": "2026-12-21T20:39:10.826490+00:00"
     },
@@ -102,7 +128,7 @@
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8982507002",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-21",
+      "posted": "2026-12-22",
       "tags": [],
       "first_seen": "2026-12-18T11:50:11.102421+00:00"
     },
@@ -114,7 +140,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8316020",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-21",
+      "posted": "2026-12-22",
       "tags": [],
       "first_seen": "2026-12-18T03:29:15.502426+00:00"
     },
@@ -138,7 +164,7 @@
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8987324002",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-21",
+      "posted": "2026-12-22",
       "tags": [],
       "first_seen": "2026-12-17T21:40:15.650231+00:00"
     },
@@ -198,7 +224,7 @@
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8982284002",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-21",
+      "posted": "2026-12-22",
       "tags": [],
       "first_seen": "2026-12-16T08:17:06.728183+00:00"
     },
@@ -248,7 +274,7 @@
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8845483002",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-21",
+      "posted": "2026-12-22",
       "tags": [],
       "first_seen": "2026-12-11T07:23:54.302570+00:00"
     },
@@ -267,18 +293,6 @@
         "sys admin"
       ],
       "first_seen": "2026-12-11T07:23:54.302570+00:00"
-    },
-    {
-      "id": "7c9d67637406f634",
-      "title": "Product Manager II",
-      "company": "Razorpay",
-      "location": "Bengaluru",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759463005",
-      "source": "Greenhouse",
-      "salary": null,
-      "posted": "2026-12-10",
-      "tags": [],
-      "first_seen": "2026-12-10T12:23:00.617536+00:00"
     },
     {
       "id": "811a5c6d7770aaa5",
@@ -301,6 +315,18 @@
       "source": "Greenhouse",
       "salary": null,
       "posted": "2026-12-21",
+      "tags": [],
+      "first_seen": "2026-12-10T12:23:00.617536+00:00"
+    },
+    {
+      "id": "7c9d67637406f634",
+      "title": "Product Manager II",
+      "company": "Razorpay",
+      "location": "Bengaluru",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759463005",
+      "source": "Greenhouse",
+      "salary": null,
+      "posted": "2026-12-10",
       "tags": [],
       "first_seen": "2026-12-10T12:23:00.617536+00:00"
     },
@@ -783,7 +809,7 @@
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8855883002",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-21",
+      "posted": "2026-12-22",
       "tags": [],
       "first_seen": "2026-11-23T23:09:51.156207+00:00"
     },
@@ -821,7 +847,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-21",
+      "posted": "2026-12-22",
       "tags": [],
       "first_seen": "2026-11-21T01:53:59.632899+00:00"
     },
@@ -833,7 +859,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-21",
+      "posted": "2026-12-22",
       "tags": [],
       "first_seen": "2026-11-21T01:53:59.632899+00:00"
     },
@@ -917,7 +943,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8331370",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-11-23",
+      "posted": "2026-12-22",
       "tags": [],
       "first_seen": "2026-11-09T21:48:04.410277+00:00"
     },
@@ -929,7 +955,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8359289",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-21",
+      "posted": "2026-12-22",
       "tags": [],
       "first_seen": "2026-11-07T00:31:51.824787+00:00"
     },
@@ -1001,7 +1027,7 @@
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8909618002",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-21",
+      "posted": "2026-12-22",
       "tags": [],
       "first_seen": "2026-10-23T13:58:51.327433+00:00"
     },
@@ -1133,7 +1159,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8075185",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-21",
+      "posted": "2026-12-22",
       "tags": [],
       "first_seen": "2026-08-06T23:52:08.792183+00:00"
     },
