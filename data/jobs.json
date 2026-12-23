@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-12-22T18:35:21.761705+00:00",
-  "count": 96,
+  "generated_at": "2026-12-23T00:55:21.929831+00:00",
+  "count": 98,
   "jobs": [
+    {
+      "id": "353717a27138812b",
+      "title": "Senior Product Manager, Clinical Quality",
+      "company": "Reveleer",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-clinical-quality-reveleer-1139383",
+      "source": "RemoteOK",
+      "salary": "$110,000\u2013$160,000",
+      "posted": "2026-12-21",
+      "tags": [
+        "product"
+      ],
+      "first_seen": "2026-12-23T00:55:21.929831+00:00"
+    },
+    {
+      "id": "7f47b5ab311acf04",
+      "title": "Senior Product Manager, Integrations",
+      "company": "AppGate Cybersecurity, Inc.",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-integrations-appgate-cybersecurity-inc-1139371",
+      "source": "RemoteOK",
+      "salary": null,
+      "posted": "2026-12-21",
+      "tags": [
+        "product"
+      ],
+      "first_seen": "2026-12-23T00:55:21.929831+00:00"
+    },
     {
       "id": "795ded6560b604f0",
       "title": "Senior Product Manager, Workforce Management & Staff Competency",
@@ -596,7 +624,7 @@
       "url": "https://www.coinbase.com/careers/positions/8031207?gh_jid=8031207",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-18",
+      "posted": "2026-12-22",
       "tags": [],
       "first_seen": "2026-12-01T05:20:36.623516+00:00"
     },
@@ -840,11 +868,11 @@
       "first_seen": "2026-11-23T11:35:14.946157+00:00"
     },
     {
-      "id": "18cf3edc6718f965",
+      "id": "ef976cc5081d84d2",
       "title": "Staff Product Manager, Agentic Ads Buying",
       "company": "Reddit",
       "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
       "source": "Greenhouse",
       "salary": null,
       "posted": "2026-12-22",
@@ -852,11 +880,11 @@
       "first_seen": "2026-11-21T01:53:59.632899+00:00"
     },
     {
-      "id": "ef976cc5081d84d2",
+      "id": "18cf3edc6718f965",
       "title": "Staff Product Manager, Agentic Ads Buying",
       "company": "Reddit",
       "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
       "source": "Greenhouse",
       "salary": null,
       "posted": "2026-12-22",
