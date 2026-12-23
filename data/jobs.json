@@ -1,7 +1,47 @@
 {
-  "generated_at": "2026-12-23T00:55:21.929831+00:00",
-  "count": 98,
+  "generated_at": "2026-12-23T09:25:54.361313+00:00",
+  "count": 101,
   "jobs": [
+    {
+      "id": "b43b1371499ed0b4",
+      "title": "Principal Product Manager, AI Systems (Remote)",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-principal-product-manager-ai-systems-remote-crowdstrike-1139401",
+      "source": "RemoteOK",
+      "salary": null,
+      "posted": "2026-12-22",
+      "tags": [
+        "product"
+      ],
+      "first_seen": "2026-12-23T09:25:54.361313+00:00"
+    },
+    {
+      "id": "a4a49740d839193c",
+      "title": "Senior Product Manager, Ads Ranking",
+      "company": "Reddit",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-ads-ranking-reddit-1139397",
+      "source": "RemoteOK",
+      "salary": null,
+      "posted": "2026-12-22",
+      "tags": [
+        "product"
+      ],
+      "first_seen": "2026-12-23T09:25:54.361313+00:00"
+    },
+    {
+      "id": "f8b80fa61009b54a",
+      "title": "Product Manager II - Ranking",
+      "company": "Meesho",
+      "location": "Bangalore, Karnataka",
+      "url": "https://jobs.lever.co/meesho/9205b29b-1f94-46b9-93b9-585cb0aebcd9",
+      "source": "Lever",
+      "salary": null,
+      "posted": "2026-12-16",
+      "tags": [],
+      "first_seen": "2026-12-23T09:25:54.361313+00:00"
+    },
     {
       "id": "353717a27138812b",
       "title": "Senior Product Manager, Clinical Quality",
