@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-24T01:02:35.339561+00:00",
-  "count": 99,
+  "generated_at": "2026-12-24T09:42:20.217969+00:00",
+  "count": 100,
   "jobs": [
+    {
+      "id": "3262b6260a6ab961",
+      "title": "Product Manager II - Mall",
+      "company": "Meesho",
+      "location": "Bangalore, Karnataka",
+      "url": "https://jobs.lever.co/meesho/e7f700a1-9d17-4cd5-ba42-1a6c3a8dbe3a",
+      "source": "Lever",
+      "salary": null,
+      "posted": "2026-12-24",
+      "tags": [],
+      "first_seen": "2026-12-24T09:42:20.217969+00:00"
+    },
     {
       "id": "b43b1371499ed0b4",
       "title": "Principal Product Manager, AI Systems (Remote)",
