@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T18:29:32.795292+00:00",
-  "count": 100,
+  "generated_at": "2026-12-24T01:02:35.339561+00:00",
+  "count": 99,
   "jobs": [
     {
       "id": "b43b1371499ed0b4",
@@ -878,18 +878,6 @@
       "source": "Greenhouse",
       "salary": null,
       "posted": "2026-12-22",
-      "tags": [],
-      "first_seen": "2026-11-23T23:09:51.156207+00:00"
-    },
-    {
-      "id": "710bd9c484f5cd3d",
-      "title": "Product Manager, Infrastructure",
-      "company": "Stripe",
-      "location": "US-Seattle, US-Remote",
-      "url": "https://stripe.com/jobs/search?gh_jid=8165265",
-      "source": "Greenhouse",
-      "salary": null,
-      "posted": "2026-11-23",
       "tags": [],
       "first_seen": "2026-11-23T23:09:51.156207+00:00"
     },
