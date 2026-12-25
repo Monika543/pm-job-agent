@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-25T00:59:16.451470+00:00",
+  "generated_at": "2026-12-25T09:44:05.130197+00:00",
   "count": 100,
   "jobs": [
+    {
+      "id": "fec5956968f897ab",
+      "title": "CUDA Python Technical Product Manager",
+      "company": "NVIDIA",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-cuda-python-technical-product-manager-nvidia-1139507",
+      "source": "RemoteOK",
+      "salary": null,
+      "posted": "2026-12-24",
+      "tags": [
+        "product"
+      ],
+      "first_seen": "2026-12-25T09:44:05.130197+00:00"
+    },
     {
       "id": "c6eb14b3c445010c",
       "title": "Head of Product and Technology Finance",
@@ -147,6 +161,18 @@
       "first_seen": "2026-12-22T02:29:56.871341+00:00"
     },
     {
+      "id": "a505d06345f8329c",
+      "title": "Staff Product Manager, Secrets Manager",
+      "company": "GitLab",
+      "location": "Remote, United States",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8993229002",
+      "source": "Greenhouse",
+      "salary": null,
+      "posted": "2026-12-22",
+      "tags": [],
+      "first_seen": "2026-12-21T20:39:10.826490+00:00"
+    },
+    {
       "id": "368bce7f58d37bff",
       "title": "Senior Product Manager - Financials",
       "company": "Buildertrend",
@@ -172,18 +198,6 @@
       "tags": [
         "product"
       ],
-      "first_seen": "2026-12-21T20:39:10.826490+00:00"
-    },
-    {
-      "id": "a505d06345f8329c",
-      "title": "Staff Product Manager, Secrets Manager",
-      "company": "GitLab",
-      "location": "Remote, United States",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8993229002",
-      "source": "Greenhouse",
-      "salary": null,
-      "posted": "2026-12-22",
-      "tags": [],
       "first_seen": "2026-12-21T20:39:10.826490+00:00"
     },
     {
@@ -833,18 +847,6 @@
         "careers page",
         "verify on site"
       ],
-      "first_seen": "2026-11-25T03:53:32.114664+00:00"
-    },
-    {
-      "id": "2189cd5cf14a21a5",
-      "title": "Senior Product Manager",
-      "company": "Coinbase",
-      "location": "Remote - USA",
-      "url": "https://www.coinbase.com/careers/positions/8415721?gh_jid=8415721",
-      "source": "Greenhouse",
-      "salary": null,
-      "posted": "2026-11-24",
-      "tags": [],
       "first_seen": "2026-11-25T03:53:32.114664+00:00"
     },
     {
