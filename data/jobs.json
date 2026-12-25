@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-24T18:08:32.319452+00:00",
+  "generated_at": "2026-12-25T00:59:16.451470+00:00",
   "count": 100,
   "jobs": [
+    {
+      "id": "c6eb14b3c445010c",
+      "title": "Head of Product and Technology Finance",
+      "company": "Zoom",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-head-of-product-and-technology-finance-zoom-1139480",
+      "source": "RemoteOK",
+      "salary": null,
+      "posted": "2026-12-23",
+      "tags": [
+        "product"
+      ],
+      "first_seen": "2026-12-25T00:59:16.451470+00:00"
+    },
     {
       "id": "3262b6260a6ab961",
       "title": "Product Manager II - Mall",
@@ -220,7 +234,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8316020",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-23",
+      "posted": "2026-12-24",
       "tags": [],
       "first_seen": "2026-12-18T03:29:15.502426+00:00"
     },
@@ -858,18 +872,6 @@
       "first_seen": "2026-11-24T19:50:06.643382+00:00"
     },
     {
-      "id": "66324cb1e7dd8286",
-      "title": "Product Manager II",
-      "company": "Coinbase",
-      "location": "Remote - USA",
-      "url": "https://www.coinbase.com/careers/positions/8396806?gh_jid=8396806",
-      "source": "Greenhouse",
-      "salary": null,
-      "posted": "2026-11-24",
-      "tags": [],
-      "first_seen": "2026-11-24T19:50:06.643382+00:00"
-    },
-    {
       "id": "a2ac8670605353fa",
       "title": "Product Lead, Support Experience",
       "company": "Stripe",
@@ -901,7 +903,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-23",
+      "posted": "2026-12-24",
       "tags": [],
       "first_seen": "2026-11-21T01:53:59.632899+00:00"
     },
@@ -913,7 +915,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-23",
+      "posted": "2026-12-24",
       "tags": [],
       "first_seen": "2026-11-21T01:53:59.632899+00:00"
     },
@@ -949,7 +951,7 @@
       "url": "https://www.coinbase.com/careers/positions/8374607?gh_jid=8374607",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-14",
+      "posted": "2026-12-24",
       "tags": [],
       "first_seen": "2026-11-10T21:07:32.214371+00:00"
     },
@@ -1009,7 +1011,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8359289",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-23",
+      "posted": "2026-12-24",
       "tags": [],
       "first_seen": "2026-11-07T00:31:51.824787+00:00"
     },
@@ -1213,7 +1215,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8075185",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-23",
+      "posted": "2026-12-24",
       "tags": [],
       "first_seen": "2026-08-06T23:52:08.792183+00:00"
     },
