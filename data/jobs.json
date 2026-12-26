@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T00:46:27.765619+00:00",
-  "count": 100,
+  "generated_at": "2026-12-26T09:17:14.391601+00:00",
+  "count": 99,
   "jobs": [
     {
       "id": "fec5956968f897ab",
@@ -833,21 +833,6 @@
       "posted": "2026-12-08",
       "tags": [],
       "first_seen": "2026-11-25T16:35:16.011745+00:00"
-    },
-    {
-      "id": "0f0165797b0cf5dd",
-      "title": "PM role(s) spotted: Product Manager",
-      "company": "Jumbotail",
-      "location": "See careers page",
-      "url": "https://www.jumbotail.com/careers",
-      "source": "Page watcher",
-      "salary": null,
-      "posted": null,
-      "tags": [
-        "careers page",
-        "verify on site"
-      ],
-      "first_seen": "2026-11-25T03:53:32.114664+00:00"
     },
     {
       "id": "6f4a6b605bc41aa3",
