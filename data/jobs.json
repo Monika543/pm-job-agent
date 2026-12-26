@@ -1,7 +1,22 @@
 {
-  "generated_at": "2026-12-26T09:17:14.391601+00:00",
+  "generated_at": "2026-12-26T17:11:42.675107+00:00",
   "count": 99,
   "jobs": [
+    {
+      "id": "0f0165797b0cf5dd",
+      "title": "PM role(s) spotted: Product Manager",
+      "company": "Jumbotail",
+      "location": "See careers page",
+      "url": "https://www.jumbotail.com/careers",
+      "source": "Page watcher",
+      "salary": null,
+      "posted": null,
+      "tags": [
+        "careers page",
+        "verify on site"
+      ],
+      "first_seen": "2026-12-26T17:11:42.675107+00:00"
+    },
     {
       "id": "fec5956968f897ab",
       "title": "CUDA Python Technical Product Manager",
@@ -785,18 +800,6 @@
       "posted": "2026-11-18",
       "tags": [],
       "first_seen": "2026-11-26T20:46:02.430314+00:00"
-    },
-    {
-      "id": "a8c3bab470c5219d",
-      "title": "Product Manager II",
-      "company": "Razorpay",
-      "location": "Bengaluru",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4715389005",
-      "source": "Greenhouse",
-      "salary": null,
-      "posted": "2026-11-25",
-      "tags": [],
-      "first_seen": "2026-11-26T11:45:11.217457+00:00"
     },
     {
       "id": "0383c3e9acc6176b",
