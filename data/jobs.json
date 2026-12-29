@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-29T05:28:24.502417+00:00",
+  "generated_at": "2026-12-29T14:20:04.551121+00:00",
   "count": 96,
   "jobs": [
+    {
+      "id": "a2eeaf83e121fb9f",
+      "title": "Product Manager II - Rize",
+      "company": "Razorpay",
+      "location": "Bengaluru",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767351005",
+      "source": "Greenhouse",
+      "salary": null,
+      "posted": "2026-12-29",
+      "tags": [],
+      "first_seen": "2026-12-29T14:20:04.551121+00:00"
+    },
     {
       "id": "0f0165797b0cf5dd",
       "title": "PM role(s) spotted: Product Manager",
@@ -263,7 +275,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8316020",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-28",
+      "posted": "2026-12-29",
       "tags": [],
       "first_seen": "2026-12-18T03:29:15.502426+00:00"
     },
@@ -748,20 +760,6 @@
       "first_seen": "2026-11-30T12:44:31.463431+00:00"
     },
     {
-      "id": "4c388e3e596d7140",
-      "title": "Senior Product Manager, Custody",
-      "company": "Paxos",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-custody-paxos-1138241",
-      "source": "RemoteOK",
-      "salary": "$216,000\u2013$247,650",
-      "posted": "2026-11-28",
-      "tags": [
-        "product"
-      ],
-      "first_seen": "2026-11-29T11:18:29.982171+00:00"
-    },
-    {
       "id": "0383c3e9acc6176b",
       "title": "Senior Product Manager, Workforce Management",
       "company": "Coinbase",
@@ -853,7 +851,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-28",
+      "posted": "2026-12-29",
       "tags": [],
       "first_seen": "2026-11-21T01:53:59.632899+00:00"
     },
@@ -865,7 +863,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-28",
+      "posted": "2026-12-29",
       "tags": [],
       "first_seen": "2026-11-21T01:53:59.632899+00:00"
     },
@@ -961,7 +959,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8359289",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-28",
+      "posted": "2026-12-29",
       "tags": [],
       "first_seen": "2026-11-07T00:31:51.824787+00:00"
     },
@@ -1165,7 +1163,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8075185",
       "source": "Greenhouse",
       "salary": null,
-      "posted": "2026-12-28",
+      "posted": "2026-12-29",
       "tags": [],
       "first_seen": "2026-08-06T23:52:08.792183+00:00"
     },
