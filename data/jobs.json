@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:20:04.551121+00:00",
+  "generated_at": "2026-12-29T21:40:22.662300+00:00",
   "count": 96,
   "jobs": [
     {
@@ -70,20 +70,6 @@
       "first_seen": "2026-12-24T09:42:20.217969+00:00"
     },
     {
-      "id": "b43b1371499ed0b4",
-      "title": "Principal Product Manager, AI Systems (Remote)",
-      "company": "CrowdStrike",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-principal-product-manager-ai-systems-remote-crowdstrike-1139401",
-      "source": "RemoteOK",
-      "salary": null,
-      "posted": "2026-12-22",
-      "tags": [
-        "product"
-      ],
-      "first_seen": "2026-12-23T09:25:54.361313+00:00"
-    },
-    {
       "id": "a4a49740d839193c",
       "title": "Senior Product Manager, Ads Ranking",
       "company": "Reddit",
@@ -107,6 +93,20 @@
       "salary": null,
       "posted": "2026-12-16",
       "tags": [],
+      "first_seen": "2026-12-23T09:25:54.361313+00:00"
+    },
+    {
+      "id": "b43b1371499ed0b4",
+      "title": "Principal Product Manager, AI Systems (Remote)",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-principal-product-manager-ai-systems-remote-crowdstrike-1139401",
+      "source": "RemoteOK",
+      "salary": null,
+      "posted": "2026-12-22",
+      "tags": [
+        "product"
+      ],
       "first_seen": "2026-12-23T09:25:54.361313+00:00"
     },
     {
