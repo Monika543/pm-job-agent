@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T21:52:19.988334+00:00",
-  "count": 98,
+  "generated_at": "2026-12-29T05:28:24.502417+00:00",
+  "count": 96,
   "jobs": [
     {
       "id": "0f0165797b0cf5dd",
@@ -760,34 +760,6 @@
         "product"
       ],
       "first_seen": "2026-11-29T11:18:29.982171+00:00"
-    },
-    {
-      "id": "742865a0e55fb0ba",
-      "title": "Lead Product Manager, Financial Institutions",
-      "company": "TRM Labs",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-lead-product-manager-financial-institutions-trm-labs-1138235",
-      "source": "RemoteOK",
-      "salary": null,
-      "posted": "2026-11-28",
-      "tags": [
-        "product"
-      ],
-      "first_seen": "2026-11-29T01:46:41.432351+00:00"
-    },
-    {
-      "id": "eab0140a8a9df575",
-      "title": "Senior Product Manager, Offers & Loyalty Partnerships",
-      "company": "Hopper",
-      "location": "Canada Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-offers-loyalty-partnerships-hopper-1138234",
-      "source": "RemoteOK",
-      "salary": "$299,000\u2013$380,000",
-      "posted": "2026-11-28",
-      "tags": [
-        "product"
-      ],
-      "first_seen": "2026-11-29T01:46:41.432351+00:00"
     },
     {
       "id": "0383c3e9acc6176b",
