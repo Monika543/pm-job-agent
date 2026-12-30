@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-12-29T21:40:22.662300+00:00",
-  "count": 96,
+  "generated_at": "2026-12-30T04:26:48.200715+00:00",
+  "count": 98,
   "jobs": [
+    {
+      "id": "9d51814f00f155a8",
+      "title": "Product Manager - AI Inference & Model Serving",
+      "company": "Mirantis",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-model-serving-mirantis-1139563",
+      "source": "RemoteOK",
+      "salary": null,
+      "posted": "2026-12-29",
+      "tags": [
+        "product"
+      ],
+      "first_seen": "2026-12-30T04:26:48.200715+00:00"
+    },
+    {
+      "id": "cd368ee24e095ec2",
+      "title": "Product Manager, AI Inference Infrastructure",
+      "company": "Mirantis",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-infrastructure-mirantis-1139562",
+      "source": "RemoteOK",
+      "salary": null,
+      "posted": "2026-12-29",
+      "tags": [
+        "product"
+      ],
+      "first_seen": "2026-12-30T04:26:48.200715+00:00"
+    },
     {
       "id": "a2eeaf83e121fb9f",
       "title": "Product Manager II - Rize",
